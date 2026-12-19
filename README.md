@@ -34,6 +34,7 @@ The hash must match. Reference: release notes and SHA256SUMS.txt.
 
 ### Chat
 - Chat history stored on the device.
+- Side panel with sampler presets, own presets, sampler values, context and MoE switches.
 - Long replies continue automatically instead of stopping at the output limit.
 - Markdown rendering including tables.
 - Four effort levels above the message box: Fast, Normal, Thorough, Maximum. Each shows its maximum duration on the loaded model.
@@ -47,7 +48,8 @@ The hash must match. Reference: release notes and SHA256SUMS.txt.
 - Behaviour presets from strictly safe to unrestricted, plus own presets.
 
 ### Models
-- Any GGUF model file supplied by the user.
+- Any GGUF model file supplied by the user. Engine: llama.cpp 1.2.0.
+- The empty chat lists the models; one tap loads a model.
 - Mixture-of-Experts models larger than free memory run by reading experts from storage on demand.
 - Multi-part models (two or three files) import as one model.
 - Required free memory shown per model before loading; free memory and CPU temperature shown live.
@@ -100,6 +102,7 @@ The hash must match. Reference: release notes and SHA256SUMS.txt.
 - Output is produced by the model and can be wrong. See DISCLAIMER.md.
 - Speed depends on device and model file. A model much larger than free memory reads heavily from storage.
 - Dense models and MoE models outside the supported families must fit into free memory; otherwise generation takes several seconds per token.
+- Multi-part models do not stream experts and must fit into free memory.
 - LAN mode of the local API server uses plain HTTP.
 - The address filter of the web tools does not stop DNS rebinding. See SECURITY.md.
 - A rooted or compromised device defeats the app lock.
@@ -109,7 +112,8 @@ The hash must match. Reference: release notes and SHA256SUMS.txt.
 GGUF files from Hugging Face. Recommended start: Qwen3-30B-A3B, quantization Q4_K_M (about 18 GB).
 
 MoE families that run larger than free memory:
-- Qwen3 MoE, Qwen2 MoE, Qwen3-VL and Qwen2-VL MoE, Qwen3.5 MoE
+- Qwen4 MoE, Qwen3 MoE, Qwen3-Next, Qwen2 MoE, Qwen3-VL and Qwen2-VL MoE, Qwen3.5 MoE
+- DeepSeek V2 to V4.1, Kimi, GLM-5, ERNIE 4.5 MoE, Granite MoE, Phi MoE
 - Gemma 4 MoE
 - gpt-oss (20B, 120B)
 - LFM2 and LFM2.5 MoE
@@ -121,7 +125,7 @@ MoE families that run larger than free memory:
 - dots.llm1
 - MiniMax M2
 
-Multi-part files: select all parts in the file picker (long-press the first, tap the rest) and choose "Import a copy".
+Multi-part files: select all parts in the file picker (long-press the first, tap the rest). They are copied into the app.
 
 Quantization:
 - `Q4_0` — runs on the GPU path.

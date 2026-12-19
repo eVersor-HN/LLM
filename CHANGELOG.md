@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.44.0 — 2026-12-19
+
+### Added
+- Model list on the empty chat: one tap loads a model and the chat is ready.
+- Side panel on the right (swipe left or the slider symbol): sampler presets, own presets, temperature, Top-P, Top-K, Min-P, repeat penalty, answer length, context, threads, MoE switches.
+- Own presets save sampler, answer length and system prompt under a name.
+- Model name above the chat; tap it to switch models.
+- Model support from llama.cpp 1.2.0, including Qwen4 MoE (Qwen4-35B-A3B).
+- Expert streaming for Qwen4 MoE, Qwen3-Next, DeepSeek V2 to V4.1, Kimi, GLM-5, ERNIE 4.5 MoE, Granite MoE, Phi MoE and further MoE families.
+- Expert streaming for model files whose experts are stored with combined gate and up weights.
+
+### Changed
+- Inference engine updated from llama.cpp b10015 to 1.2.0.
+- The welcome dialog on first start is removed.
+- The add-model dialog is shortened; choices are "Copy" and "Use in place".
+
+### Fixed
+- Models added with "Use in place" failed to load when expert streaming was active.
+
 ## 0.43.0 — 2026-09-06
 
 ### Added
