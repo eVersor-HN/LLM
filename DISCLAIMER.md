@@ -13,7 +13,7 @@ independent verification.** It is not professional advice of any kind.
 ## Content controls
 
 The app lets you shape the assistant's behaviour, up to and including presets that impose no
-restraint, and the story mode offers an explicit-content switch. These are requests made of the
+restraint. These are requests made of the
 model: what a given model file actually does with them is a property of that file, not of this app.
 The app applies no content filter of its own and makes no representation about what any model will
 write. **You choose the model and the settings, and you are responsible for what you generate and

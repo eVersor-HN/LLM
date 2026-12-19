@@ -3,3 +3,13 @@
 
 # Per-version notes live in CHANGELOG.md; release bodies carry the hash only.
 RELEASE_NOTES_*.md
+
+# Never in the repository
+.claude/
+CLAUDE.md
+AGENTS.md
+*.keystore
+*.jks
+keystore.properties
+local.properties
+.env
